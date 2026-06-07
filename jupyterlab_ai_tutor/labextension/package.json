@@ -1,0 +1,49 @@
+{
+  "name": "jupyterlab-ai-tutor",
+  "version": "0.1.0",
+  "description": "A JupyterLab classroom AI tutor prototype with notebook-aware task context and a server-side LLM proxy.",
+  "keywords": [
+    "jupyter",
+    "jupyterlab",
+    "jupyterlab-extension"
+  ],
+  "license": "BSD-3-Clause",
+  "author": "Classroom AI Tutor MVP",
+  "files": [
+    "lib/**/*",
+    "style/**/*",
+    "jupyterlab_ai_tutor/labextension/**/*"
+  ],
+  "style": "style/base.css",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "npm run build:lib && npm run build:labextension",
+    "build:lib": "tsc",
+    "build:labextension": "jupyter labextension build .",
+    "watch": "tsc -w",
+    "clean": "rimraf lib jupyterlab_ai_tutor/labextension"
+  },
+  "dependencies": {
+    "@jupyterlab/application": "^4.5.0",
+    "@jupyterlab/apputils": "^4.5.0",
+    "@jupyterlab/cells": "^4.5.0",
+    "@jupyterlab/notebook": "^4.5.0",
+    "@jupyterlab/services": "^7.5.0",
+    "@lumino/widgets": "^2.7.0"
+  },
+  "devDependencies": {
+    "@jupyterlab/builder": "^4.5.0",
+    "rimraf": "^6.0.1",
+    "typescript": "~5.7.3"
+  },
+  "jupyterlab": {
+    "extension": true,
+    "outputDir": "jupyterlab_ai_tutor/labextension",
+    "_build": {
+      "load": "static\\remoteEntry.a57eb0de054fe88a3fda.js",
+      "extension": "./extension",
+      "style": "./style"
+    }
+  }
+}

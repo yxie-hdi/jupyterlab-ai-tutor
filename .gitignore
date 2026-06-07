@@ -1,0 +1,26 @@
+node_modules/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+tsconfig.tsbuildinfo
+
+# Local runtime files and secrets
+*.log
+.env
+.env.*
+key.txt
+
+# Build artifacts that can be regenerated during development.
+# Keep lib/ and jupyterlab_ai_tutor/labextension/ committed when publishing
+# this prebuilt JupyterLab extension.
+dist/
+build/

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jupyterlab-ai-tutor"
+version = "0.1.0"
+description = "A JupyterLab classroom AI tutor prototype with notebook-aware task context and a server-side LLM proxy."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-3-Clause"
+authors = [
+  { name = "Classroom AI Tutor MVP" }
+]
+dependencies = [
+  "jupyterlab>=4.0.0,<5",
+  "jupyter_server>=2.0.0"
+]
+classifiers = [
+  "Framework :: Jupyter",
+  "Framework :: Jupyter :: JupyterLab",
+  "Framework :: Jupyter :: JupyterLab :: 4",
+  "Programming Language :: Python :: 3"
+]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"jupyterlab_ai_tutor/labextension" = "share/jupyter/labextensions/jupyterlab-ai-tutor"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src",
+  "style",
+  "jupyterlab_ai_tutor",
+  "package.json",
+  "tsconfig.json",
+  "README.md"
+]

@@ -1,0 +1,71 @@
+.jp-AITutorPanel {
+  box-sizing: border-box;
+  min-width: 280px;
+  height: 100%;
+  padding: 12px;
+  overflow: auto;
+  color: var(--jp-ui-font-color1);
+  background: var(--jp-layout-color1);
+  font-size: var(--jp-ui-font-size1);
+}
+
+.jp-AITutorPanel-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.jp-AITutorPanel-meta {
+  margin-bottom: 10px;
+  color: var(--jp-ui-font-color2);
+  font-size: 12px;
+}
+
+.jp-AITutorPanel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.jp-AITutorPanel-actions button {
+  min-height: 26px;
+  padding: 3px 8px;
+  border: 1px solid var(--jp-border-color2);
+  border-radius: 4px;
+  color: var(--jp-ui-font-color1);
+  background: var(--jp-layout-color2);
+  cursor: pointer;
+}
+
+.jp-AITutorPanel-actions button:hover {
+  background: var(--jp-layout-color3);
+}
+
+.jp-AITutorPanel-response {
+  padding: 10px;
+  border: 1px solid var(--jp-border-color2);
+  border-radius: 4px;
+  background: var(--jp-layout-color0);
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.jp-AITutorPanel-context {
+  margin-top: 12px;
+}
+
+.jp-AITutorPanel-context summary {
+  cursor: pointer;
+  color: var(--jp-ui-font-color2);
+}
+
+.jp-AITutorPanel-context pre {
+  max-height: 180px;
+  overflow: auto;
+  padding: 8px;
+  border: 1px solid var(--jp-border-color2);
+  border-radius: 4px;
+  background: var(--jp-layout-color2);
+  font-size: 11px;
+}
